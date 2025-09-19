@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "A Leakage-Free Benchmark for Early Warning on OULAD (LOMO)"
+message: "If you use this software, please cite it as below."
+type: software
+version: v1.0.0
+date-released: "YYYY-MM-DD"
+url: "https://github.com/<org>/<repo>"
+repository-code: "https://github.com/<org>/<repo>"
+doi: "10.5281/zenodo.<id>"
+license: 
+  - AGPL-3.0
+  - CC-BY-NC-4.0
+authors:
+  - family-names: "Nguyen"
+    given-names: "Trung Kiet"
+    orcid: "https://orcid.org/[orcid-placeholder]"
+keywords:
+  - educational data mining
+  - early warning systems
+  - temporal leakage
+  - cross-validation
+  - learning analytics
+  - OULAD
+  - LOMO
+  - student dropout prediction
+abstract: >-
+  A rigorous evaluation framework for early-warning systems in education
+  using the Open University Learning Analytics Dataset (OULAD) with
+  Leave-One-Module-Out (LOMO) cross-validation to prevent temporal leakage.
+  This benchmark implements temporal-leakage-free evaluation protocols,
+  student-clustered bootstrap confidence intervals, and comprehensive
+  statistical analysis including decision curve analysis. The codebase
+  is dual-licensed: source code under AGPL-3.0 and research artifacts
+  (figures, tables, predictions) under CC BY-NC 4.0.
+license-url: 
+  - "https://www.gnu.org/licenses/agpl-3.0.html"
+  - "https://creativecommons.org/licenses/by-nc/4.0/"

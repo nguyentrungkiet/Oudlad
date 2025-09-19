@@ -1,0 +1,43 @@
+﻿# Data files (available on Zenodo)
+*.zip
+*.duckdb
+work.duckdb
+Oulad_v2.zip
+Dataset/
+parquet/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output files (can be regenerated)
+outputs/
+manifests/
+artifacts_v1.0.0/
+artifacts_v1.0.0_final/
+*.png
+*.pdf
+*.csv
+
+# Temporary files
+*.tmp
+*.log
